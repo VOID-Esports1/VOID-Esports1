@@ -5,4 +5,4 @@
 Unknown and renowned stand on the same floor; only the score decides.
 
 <!--
-**VOID-Esports/VOID-Esports** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**VOID-Esports1/VOID-Esports** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
